@@ -1,0 +1,15 @@
+@UserManagementAPI_HostAddress = http://localhost:5100
+
+GET {{UserManagementAPI_HostAddress}}/api/User
+
+###
+
+POST {{UserManagementAPI_HostAddress}}/api/User
+Content-Type: application/json
+
+{
+    "firstName": "",
+    "lastName": "Doe",
+    "email": "john.doe@example.com",
+    "department": "Engineering"
+}    
